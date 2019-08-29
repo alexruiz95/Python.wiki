@@ -1,0 +1,1 @@
+[Understanding slice notation](https://stackoverflow.com/questions/509211/understanding-slice-notation/509295#509295)
